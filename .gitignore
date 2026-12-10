@@ -1,0 +1,17 @@
+.analysis/
+artifacts/
+recovered-original/bin/
+recovered-original/obj/
+src/**/bin/
+src/**/obj/
+tests/**/bin/
+tests/**/obj/
+/CleanRam.exe
+/recovered-original/
+/build.ps1
+.vs/
+*.user
+*.suo
+.env
+.env.*
+!.env.example
