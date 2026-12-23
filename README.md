@@ -23,10 +23,7 @@ Download the latest release from [GitHub Releases](https://github.com/duykhang02
 
 | File | Size | Description |
 |---|---:|---|
-| `CleanRAM-2.0.2-win-x64.exe` | ~116 MB | Standalone executable with bundled .NET runtime. |
-| `CleanRAM-2.0.2-win-x64-compressed.exe` | ~52 MB | Standalone executable with official .NET single-file compression. May increase startup extraction overhead. |
-
-Both builds contain the exact same `CleanRAM.exe` application and cleanup behavior. Verify downloads using `SHA256SUMS.txt` attached to the release.
+| `CleanRam-win-x64.exe` | ~52 MB | Standalone Windows x64 executable with bundled .NET runtime (official single-file compression). |
 
 ## Usage
 
@@ -62,14 +59,11 @@ and then restores the original token privilege state. Errors and `NTSTATUS` retu
 git clone https://github.com/duykhang020806/CleanRam.git
 cd CleanRam
 
-# Build standalone package and run automated tests
+# Run automated tests and build CleanRam-win-x64.exe
 powershell -NoProfile -ExecutionPolicy Bypass -File .\build-modern.ps1 -Test
-
-# Build compressed single-file package
-powershell -NoProfile -ExecutionPolicy Bypass -File .\build-modern.ps1 -Package Compressed
 ```
 
-Build outputs are placed in `artifacts/CleanRAM-2.0.2-win-x64/` and `artifacts/CleanRAM-2.0.2-win-x64-compressed/`.
+The built executable is placed in `artifacts/CleanRam-win-x64/CleanRam-win-x64.exe`.
 
 ## Tests
 

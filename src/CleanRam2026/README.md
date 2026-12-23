@@ -25,14 +25,13 @@ NtSetSystemInformation(SystemMemoryListInformation = 80, MemoryEmptyWorkingSets 
 
 ## Packaging
 
-Two standalone self-contained single-file packages are built with `build-modern.ps1`:
+Built as a single standalone self-contained executable with `build-modern.ps1`:
 
-| Package | File | Size |
-|---|---|---:|
-| Standalone | `CleanRAM-2.0.2-win-x64.exe` | ~116 MB |
-| Compressed | `CleanRAM-2.0.2-win-x64-compressed.exe` | ~52 MB |
+| File | Size |
+|---|---:|
+| `CleanRam-win-x64.exe` | ~52 MB |
 
-The compressed package uses .NET's official `EnableCompressionInSingleFile` and `IncludeNativeLibrariesForSelfExtract` MSBuild properties.
+The package uses .NET's official `EnableCompressionInSingleFile` and `IncludeNativeLibrariesForSelfExtract` MSBuild properties.
 
 ## References
 
