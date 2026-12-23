@@ -1,10 +1,18 @@
-# CleanRAM
+<p align="center">
+  <img src="docs/banner.png" alt="CleanRAM Before and After" width="100%">
+</p>
 
-[![Release](https://img.shields.io/github/v/release/duykhang020806/CleanRam?style=flat-square)](https://github.com/duykhang020806/CleanRam/releases/latest)
-[![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D4?style=flat-square)](https://github.com/duykhang020806/CleanRam/releases/latest)
-[![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?style=flat-square)](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
+<h1 align="center">CleanRAM</h1>
 
-Lightweight Windows utility that trims system-wide working sets on a configurable countdown schedule, powered by direct Windows Native API calls.
+<p align="center">
+  <a href="https://github.com/duykhang020806/CleanRam/releases/latest"><img src="https://img.shields.io/github/v/release/duykhang020806/CleanRam?style=flat-square" alt="Release"></a>
+  <a href="https://github.com/duykhang020806/CleanRam/releases/latest"><img src="https://img.shields.io/badge/platform-Windows%20x64-0078D4?style=flat-square" alt="Platform"></a>
+  <a href="https://dotnet.microsoft.com/en-us/download/dotnet/10.0"><img src="https://img.shields.io/badge/.NET-10.0-512BD4?style=flat-square" alt=".NET 10"></a>
+</p>
+
+<p align="center">
+  Lightweight Windows utility that trims system-wide working sets on a configurable countdown schedule, powered by direct Windows Native API calls.
+</p>
 
 ## Features
 
