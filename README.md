@@ -2,7 +2,7 @@
   <img src="docs/banner.png" alt="CleanRAM Before and After" width="100%">
 </p>
 
-<h1 align="center">CleanRAM</h1>
+
 
 <p align="center">
   <a href="https://github.com/duykhang020806/CleanRam/releases/latest"><img src="https://img.shields.io/github/v/release/duykhang020806/CleanRam?style=flat-square" alt="Release"></a>
