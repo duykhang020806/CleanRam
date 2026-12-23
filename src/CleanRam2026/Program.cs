@@ -7,7 +7,7 @@ internal static class Program
     {
         ApplicationConfiguration.Initialize();
         Application.ThreadException += (_, e) => MessageBox.Show(
-            "Không thể hoàn tất thao tác.\n" + e.Exception.Message, "CleanRAM 2026",
+            "An unexpected error occurred.\n" + e.Exception.Message, "CleanRAM",
             MessageBoxButtons.OK, MessageBoxIcon.Error);
         Application.Run(new MainForm());
     }

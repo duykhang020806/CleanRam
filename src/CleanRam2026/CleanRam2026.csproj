@@ -8,9 +8,11 @@
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <ApplicationIcon>Assets/app.ico</ApplicationIcon>
     <ApplicationDefaultFont>Microsoft Sans Serif, 8.25pt</ApplicationDefaultFont>
-    <AssemblyName>CleanRam2026</AssemblyName>
+    <AssemblyName>CleanRAM</AssemblyName>
+    <Product>CleanRAM</Product>
+    <AssemblyTitle>CleanRAM</AssemblyTitle>
     <Version>2.0.2</Version>
-    <Description>System-wide working set cleanup with the original countdown interface.</Description>
+    <Description>Lightweight Windows utility that trims system-wide working sets on a configurable countdown schedule.</Description>
     <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
   </PropertyGroup>
 </Project>

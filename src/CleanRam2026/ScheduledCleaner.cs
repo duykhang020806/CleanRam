@@ -38,7 +38,7 @@ internal sealed class ScheduledCleaner(ISystemMemory? backend = null)
                         $"NtSetSystemInformation: 0x{status.Value:X8}. " + new System.ComponentModel.Win32Exception(code).Message);
                 }
             }
-            return new SystemCleanResult(true, before, memory.Read(), status, 0, "MemoryEmptyWorkingSets thành công.");
+            return new SystemCleanResult(true, before, memory.Read(), status, 0, "MemoryEmptyWorkingSets completed successfully.");
         }
         catch (System.ComponentModel.Win32Exception e)
         {

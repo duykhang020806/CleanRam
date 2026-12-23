@@ -10,8 +10,8 @@ internal sealed record SystemCleanResult(bool Success, MemoryInfo Before, Memory
     // This is the observed change on the whole machine, not a sum of process working sets.
     internal long AvailableDelta => After.Available - Before.Available;
     internal bool NeedsElevation => ErrorCode is 5 or 1300 or 1314;
-    internal string Status => !Success ? NeedsElevation ? "Cần quyền quản trị" : "Dọn RAM thất bại"
-        : AvailableDelta > 0 ? "Đã dọn: +" + Display.MiB(AvailableDelta) : "Đã dọn working set";
+    internal string Status => !Success ? NeedsElevation ? "Admin required" : "Cleanup failed"
+        : AvailableDelta > 0 ? "Freed: +" + Display.MiB(AvailableDelta) : "Working sets trimmed";
 }
 
 internal interface ISystemMemory
