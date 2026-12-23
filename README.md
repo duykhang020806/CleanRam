@@ -17,7 +17,7 @@
 ## Features
 
 - **System-wide working set cleanup** — calls `NtSetSystemInformation` directly with `SystemMemoryListInformation (80)` and `MemoryEmptyWorkingSets (2)`.
-- **Minimalist interface** — compact Hours / Min / Sec controls, **Start / Stop** button, and live countdown timer.
+- **Minimalist interface** — compact Hours / Min / Sec controls, **Start / Stop** button, and live countdown timer
 - **No external dependencies or child processes** — no CMD wrappers, no embedded executables, and no background services.
 - **Privilege safe** — enables `SeProfileSingleProcessPrivilege` only for the API call and restores the previous token state immediately afterward.
 - **Responsive worker execution** — cleanup runs asynchronously without freezing the UI or overlapping cycles; supports cancellation before the native call begins.
